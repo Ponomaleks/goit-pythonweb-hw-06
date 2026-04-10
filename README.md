@@ -25,7 +25,7 @@ That command will build images (if needed) and start all services in the backgro
 
 ## View Logs (Analytical Reports)
 
-To follow application logs in real time (it demonstrates analitics), run:
+To follow application logs in real time (it demonstrates analytics), run:
 
 ```bash
 docker logs -f python_app
@@ -46,6 +46,7 @@ View analytical reports (logs):
 ```bash
 docker logs -f python_app
 ```
+Note: Use Ctrl + C to exit log view without stopping the container.
 
 Restart the application (to re-run reports):
 
